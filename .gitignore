@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+backend/vectors/
+backend/sessions/
+backend/uploads/
+
+# Node.js / React
+node_modules/
+dist/
+.DS_Store
+
+# Static build from frontend
+backend/static_react/
